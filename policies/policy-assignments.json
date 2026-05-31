@@ -1,0 +1,28 @@
+{
+  "policyAssignments": [
+    {
+      "name": "require-resource-tags",
+      "displayName": "Require Project and Environment tags",
+      "description": "Ensures all resources have mandatory Project tag for cost allocation",
+      "policyDefinitionId": "96670d01-0a4d-4649-9c89-2d3abc0a5025",
+      "scope": "subscription",
+      "complianceControl": "FinOps-CostAllocation"
+    },
+    {
+      "name": "allowed-locations",
+      "displayName": "Restrict resources to approved regions",
+      "description": "Enforces data residency by limiting deployments to approved Azure regions",
+      "policyDefinitionId": "e56962a6-4747-49cd-b67b-bf8b01975c4f",
+      "scope": "subscription",
+      "complianceControl": "GDPR-DataResidency"
+    },
+    {
+      "name": "require-https-storage",
+      "displayName": "Audit storage accounts not using HTTPS",
+      "description": "Ensures all storage accounts enforce HTTPS-only traffic",
+      "policyDefinitionId": "404c3081-a854-4457-ae30-26a93ef643f9",
+      "scope": "subscription",
+      "complianceControl": "Security-DataInTransit"
+    }
+  ]
+}

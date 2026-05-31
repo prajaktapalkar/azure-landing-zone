@@ -1,0 +1,6 @@
+.env
+*.log
+.azure/
+__pycache__/
+*.tfstate
+.terraform/
