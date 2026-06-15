@@ -42,12 +42,3 @@ Management Groups (3-tier) → Hub-Spoke VNets → Azure Policy guardrails
 3. az group create --name alz-networking-rg --location eastus
 4. az deployment sub create --template-file bicep/main.bicep --location eastus
 5. Follow policy assignments in policies/policy-assignments.json
-
-## Resume bullets
-- Architected production-grade Azure Landing Zone using Bicep IaC
-  implementing hub-spoke networking, 3-tier Management Group hierarchy,
-  and Azure Policy guardrails aligned to Microsoft Cloud Adoption Framework
-- Enforced 3 compliance policies at subscription scope covering FinOps
-  cost allocation, GDPR data residency, and data-in-transit encryption
-- Delivered repeatable cloud onboarding blueprint reducing environment
-  provisioning from days to under 20 minutes for new workload teams
